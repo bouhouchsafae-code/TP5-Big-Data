@@ -1,0 +1,301 @@
+dashboard_title: 'Trajets : suivi quotidien'
+description: null
+css: ''
+slug: trajets-suivi
+certified_by: ''
+certification_details: ''
+published: true
+uuid: 26459d4d-0628-4e97-b6cd-8038bf1defe5
+position:
+  CHART-BflW7jy_8NxTM3or4WPca:
+    children: []
+    id: CHART-BflW7jy_8NxTM3or4WPca
+    meta:
+      chartId: 3
+      height: 50
+      sliceName: "Kilom\xE8tres par type de route"
+      uuid: 8f00c1e4-8be3-44d6-942f-dda75715593e
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-Wj7gB0jQEsKrHvQJxEUZE
+    type: CHART
+  CHART-IAcmftb8wJEJsOJxkM9JT:
+    children: []
+    id: CHART-IAcmftb8wJEJsOJxkM9JT
+    meta:
+      chartId: 1
+      height: 50
+      sliceName: Trajets par jour
+      uuid: 66b16c28-f409-4e35-9b04-7f0388b3c011
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-ts8tbuV4rSMZWWkF5tZBG
+    type: CHART
+  CHART-bOC6JrHkNcVywFjwoJZlw:
+    children: []
+    id: CHART-bOC6JrHkNcVywFjwoJZlw
+    meta:
+      chartId: 4
+      height: 50
+      sliceName: "Trajets par r\xE9gion"
+      uuid: 9a6df481-5265-465d-9de2-0ca58bbd8044
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-Wj7gB0jQEsKrHvQJxEUZE
+    type: CHART
+  CHART-sYAvIaBDbYwVs9tHiuRRm:
+    children: []
+    id: CHART-sYAvIaBDbYwVs9tHiuRRm
+    meta:
+      chartId: 5
+      height: 50
+      sliceName: "\xC9cart \xE0 la conso annonc\xE9e"
+      uuid: 725f7096-6fc8-4482-81d3-e96b5e561b9e
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-Y5q7stx_cw6XjtmAvJSZ2
+    type: CHART
+  CHART-yH6XCL6njfm_-Wxf1rNRk:
+    children: []
+    id: CHART-yH6XCL6njfm_-Wxf1rNRk
+    meta:
+      chartId: 2
+      height: 50
+      sliceName: "Consommation r\xE9elle"
+      uuid: 394c7439-615e-4cdb-a1d9-b8f4c4ded207
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-ts8tbuV4rSMZWWkF5tZBG
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-UXD_733q85C7d1YFpAUJF
+    - ROW-ts8tbuV4rSMZWWkF5tZBG
+    - ROW-Wj7gB0jQEsKrHvQJxEUZE
+    - ROW-Y5q7stx_cw6XjtmAvJSZ2
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: 'Trajets : suivi quotidien'
+    type: HEADER
+  MARKDOWN-ukSk46m9N5HrYe8neJoSf:
+    children: []
+    id: MARKDOWN-ukSk46m9N5HrYe8neJoSf
+    meta:
+      code: "**Donn\xE9es au 7 d\xE9cembre 2025**, recalcul\xE9es chaque nuit par\
+        \ Airflow (trajets_quotidien). Propri\xE9taire : direction des op\xE9rations.\
+        \ D\xE9finitions : documentation dbt, mod\xE8le trajets_jour."
+      height: 11
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-UXD_733q85C7d1YFpAUJF
+    type: MARKDOWN
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-UXD_733q85C7d1YFpAUJF:
+    children:
+    - MARKDOWN-ukSk46m9N5HrYe8neJoSf
+    id: ROW-UXD_733q85C7d1YFpAUJF
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-Wj7gB0jQEsKrHvQJxEUZE:
+    children:
+    - CHART-BflW7jy_8NxTM3or4WPca
+    - CHART-bOC6JrHkNcVywFjwoJZlw
+    id: ROW-Wj7gB0jQEsKrHvQJxEUZE
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-Y5q7stx_cw6XjtmAvJSZ2:
+    children:
+    - CHART-sYAvIaBDbYwVs9tHiuRRm
+    id: ROW-Y5q7stx_cw6XjtmAvJSZ2
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-ts8tbuV4rSMZWWkF5tZBG:
+    children:
+    - CHART-IAcmftb8wJEJsOJxkM9JT
+    - CHART-yH6XCL6njfm_-Wxf1rNRk
+    id: ROW-ts8tbuV4rSMZWWkF5tZBG
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  chart_configuration:
+    '3':
+      id: 3
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 4
+        - 5
+    '4':
+      id: 4
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 5
+    '5':
+      id: 5
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  native_filter_configuration:
+  - id: NATIVE_FILTER-jFLLyyDnSD-nzU3ekJgDa
+    type: NATIVE_FILTER
+    name: "R\xE9gion"
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: region
+      datasetUuid: d57385fd-5331-4385-a2fa-ff8296a98c37
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 5
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    tabsInScope: []
+  - id: NATIVE_FILTER-NTbIB-ozEG072FjbuWHuR
+    type: NATIVE_FILTER
+    name: Type de route
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: type_route
+      datasetUuid: d57385fd-5331-4385-a2fa-ff8296a98c37
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 5
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    tabsInScope: []
+  - name: "P\xE9riode"
+    filterType: filter_time
+    description: ''
+    type: NATIVE_FILTER
+    defaultValueQueriesData: null
+    requiredFirst: {}
+    controlValues:
+      enableEmptyFilter: false
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 5
+    id: NATIVE_FILTER-2K72JRKefIrNqV1mPiqrh
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    tabsInScope: []
+  chart_customization_config: []
+  refresh_frequency: 0
+  color_scheme: ''
+  expanded_slices: {}
+  label_colors: {}
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+  show_chart_timestamps: false
+  color_scheme_domain: []
+  shared_label_colors: []
+  map_label_colors:
+    autoroute: '#1FA8C9'
+    route: '#454E7C'
+    urbain: '#5AC189'
+    trajets: '#1FA8C9'
+theme_uuid: null
+version: 1.0.0

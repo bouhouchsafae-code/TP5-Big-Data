@@ -1,0 +1,7 @@
+target/
+logs/
+data/
+__pycache__/
+.DS_Store
+*.bak
+.env
